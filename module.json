@@ -1,0 +1,9 @@
+{
+  "name": "zoneid",
+  "author": "mate",
+  "description": "Displays current zone (dungeon) ID when entering or changing zones.",
+  "version": "1.0",
+  "options": {
+    "guiName": "Zone ID Display"
+  }
+}
